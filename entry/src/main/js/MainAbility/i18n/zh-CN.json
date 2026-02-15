@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "M8AX Benchmark Module"
+    },
+    {
+      "name": "MainAbility_desc",
+      "value": "CPU Performance Test"
+    },
+    {
+      "name": "MainAbility_label",
+      "value": "M8AX - Bench Primes"
+    }
+  ]
+}

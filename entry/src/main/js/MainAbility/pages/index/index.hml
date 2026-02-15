@@ -1,0 +1,47 @@
+<div class="container" onswipe="swipeHandler">
+    <list class="list-container" id="mainList" scrollexplosion="false" cachedsize="10">
+        <list-item class="item-header">
+            <text class="title">M8AX Bench</text>
+            <image src="/common/logo.png" class="logo"></image>
+        </list-item>
+        <list-item class="item-status">
+            <text class="message">{{ message }}</text>
+            <text class="sub-message" if="{{ ! isRunning && result === '' }}">Prime Number Stress Test</text>
+            <text class="result" if="{{ result !== '' }}">{{ result }}</text>
+        </list-item>
+        <list-item class="item-buttons-grid">
+            <div class="grid-container">
+                <input type="button" class="btn-grid" value="125K" onclick="prepareBench(125000)"></input>
+                <input type="button" class="btn-grid" value="250K" onclick="prepareBench(250000)"></input>
+                <input type="button" class="btn-grid" value="500K" onclick="prepareBench(500000)"></input>
+                <input type="button" class="btn-grid" value="2M" onclick="prepareBench(2000000)"></input>
+                <input type="button" class="btn-grid" value="5M" onclick="prepareBench(5000000)"></input>
+                <input type="button" class="btn-grid" value="10M" onclick="prepareBench(10000000)"></input>
+                <input type="button" class="btn-grid" value="15M" onclick="prepareBench(15000000)"></input>
+                <input type="button" class="btn-grid" value="25M" onclick="prepareBench(25000000)"></input>
+                <input type="button" class="btn-grid" value="50M" onclick="prepareBench(50000000)"></input>
+                <input type="button" class="btn-grid" value="75M" onclick="prepareBench(75000000)"></input>
+                <input type="button" class="btn-grid" value="200M" onclick="prepareBench(200000000)"></input>
+                <input type="button" class="btn-grid" value="500M" onclick="prepareBench(500000000)"></input>
+            </div>
+        </list-item>
+        <list-item class="item-details" if="{{ ! isRunning && gemelos !== '' }}">
+            <div class="card">
+                <text class="details">💎 Twins: {{ gemelos }}</text>
+                <text class="details">🔄 Capicuas: {{ capicuas }}</text>
+                <text class="dist-label">End Digits Distribution:</text>
+                <text class="dist-text">{{ distribucion }}</text>
+            </div>
+        </list-item>
+        <list-item class="item-history" if="{{ ! isRunning && lastPrimes !== '' }}">
+            <div class="history-card">
+                <text class="history-label">{{ historyTitle }}</text>
+                <text class="history-text">{{ lastPrimes }}</text>
+            </div>
+        </list-item>
+        <list-item class="item-footer">
+            <text class="footer-text">MvIiIaX • M8AX</text>
+            <text class="footer-sub">CPU Stress Test {{ currentYear }}\nYoutube - m8ax</text>
+        </list-item>
+    </list>
+</div>

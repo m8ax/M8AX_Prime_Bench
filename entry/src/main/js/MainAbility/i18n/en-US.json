@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "M8AX Benchmark Module For GT"
+    },
+    {
+      "name": "MainAbility_desc",
+      "value": "CPU Performance Stress Test For GT Series"
+    },
+    {
+      "name": "MainAbility_label",
+      "value": "M8AX - Bench Primes"
+    }
+  ]
+}
