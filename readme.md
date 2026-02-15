@@ -1,4 +1,4 @@
-# ⚡ M8AX - PrimeBench (Stress Test & Math Suite) ⚡
+# ⚡ M8AX - Prime Bench (Stress Test & Math Suite) ⚡
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HarmonyOS](https://img.shields.io/badge/HarmonyOS-000000?style=for-the-badge&logo=huawei&logoColor=white)
@@ -75,4 +75,5 @@ Desarrollado en **JavaScript (LiteOS/HarmonyOS)**, utiliza un sistema de procesa
 
 - **Start Analysis:** Triggers the prime-finding algorithm.
 - **Crown Scroll:** Navigate through the detailed results and prime history.
+
 - **Quick Exit:** Swipe right to stop the benchmark and terminate the application.
